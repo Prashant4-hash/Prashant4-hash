@@ -1,6 +1,9 @@
 <div align="center">
 
-# Prashant Patle  <img width="480" height="480" alt="PenguinsOfMadagascarHelloGIF" src="https://github.com/user-attachments/assets/01be2485-f787-48f0-a954-c3a43947a9b1" />
+# Prashant Patle  <div align="center">
+  <img width="180" alt="PenguinsOfMadagascarHelloGIF" src="https://github.com/user-attachments/assets/01be2485-f787-48f0-a954-c3a43947a9b1" />
+  <h1>Prashant Patle</h1>
+</div>
 
 **Aspiring AI/ML Engineer** · Nagpur, Maharashtra, India  
 B.Sc. Mathematics · Computer Science & Statistics
