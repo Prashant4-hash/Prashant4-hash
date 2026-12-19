@@ -1,6 +1,4 @@
 <div align="center">
-
-# Prashant Patle  <div align="center">
   <h1 align="center">
   Prashant Patle
   <img width="48" alt="PenguinsOfMadagascarHelloGIF" src="https://github.com/user-attachments/assets/01be2485-f787-48f0-a954-c3a43947a9b1" />
