@@ -1,16 +1,35 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Prashant4-hash/Prashant4-hash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Prashant Patle
+**Aspiring AI/ML Engineer** · Nagpur, Maharashtra, India  
+B.Sc. Mathematics · Computer Science & Statistics
 
-Here are some ideas to get you started:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prashant-patle)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:astcrule4@gmail.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+---
+
+### Selected Work
+
+| Project | Stack | What It Solves |
+| :--- | :--- | :--- |
+| **[fixit](https://github.com/Prashant4-hash/fixit)** | `Python` `PowerShell` | AI-powered terminal error helper |
+| **[Snapdragon-Local-NLP](https://github.com/Prashant4-hash/Snapdragon-Local-NLP)** | `Python` `NLP` | Local natural language processing workflows |
+| **[CodeAlpha_LanguageTranslator](https://github.com/Prashant4-hash/CodeAlpha_LanguageTranslator)** | `HTML` | Language translation web tool |
+
+### Core Stack
+
+* **Languages & Data:** Python, SQL, HTML, PowerShell
+* **Focus Areas:** AI/ML, Agentic AI, LLMs, Predictive Modeling
+
+<details>
+<summary><b>Academic background & current focus</b></summary>
+<br>
+
+- **Foundation:** Bachelor's in Mathematics with Computer Science & Statistics.
+- **Building:** Practical AI tooling, local NLP experiments, and developer utilities.
+- **Open to:** AI/ML internships, entry-level roles, and technical collaborations.
+
+</details>
