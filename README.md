@@ -17,7 +17,7 @@ B.Sc. Mathematics · Computer Science & Statistics
 
 ---
 
-### Selected Work
+### My Work
 
 | Project | Stack | What It Solves |
 | :--- | :--- | :--- |
