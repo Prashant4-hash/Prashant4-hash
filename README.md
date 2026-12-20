@@ -34,7 +34,7 @@ B.Sc. Mathematics · Computer Science & Statistics
 <summary><b>Academic background & current focus</b></summary>
 <br>
 
-- **Foundation:** Bachelor's in Mathematics with Computer Science & Statistics.
+- **Foundation:** Bachelor's in Mathematics with Computer Science & Statistics (Persuing)
 - **Building:** Practical AI tooling, local NLP experiments, and developer utilities.
 - **Open to:** AI/ML internships, entry-level roles, and technical collaborations.
 
