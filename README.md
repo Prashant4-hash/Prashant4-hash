@@ -3,13 +3,11 @@
   Prashant Patle
   <img width="48" alt="AnimationSmileGIF (3)" src="https://github.com/user-attachments/assets/01be2485-f787-48f0-a954-c3a43947a9b1" />
 </h1>
-
 </div>
 
 **Aspiring AI/ML Engineer** · Nagpur, Maharashtra, India  
 B.Sc. Mathematics · Computer Science & Statistics
-<div align="center">
-  <h1 align="center">
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prashant-patle)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/dbRJXFNL5p/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:astcrule4@gmail.com)
