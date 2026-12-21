@@ -16,15 +16,6 @@ B.Sc. Mathematics · Computer Science & Statistics
 
 ---
 
-### My Work
-
-| Project | Stack | What It Solves |
-| :--- | :--- | :--- |
-| **[CodeAlpha_FAQChatbot](https://github.com/Prashant4-hash/CodeAlpha_FAQChatbot)** | `Python` `NLTK` `scikit-learn` `Flask` `HTML` `CSS` `JavaScript` | FAQChatbot for Bhashantar - translation tool |
-| **[CodeAlpha_ObjectDetectionTracking](https://github.com/Prashant4-hash/CodeAlpha_ObjectDetectionTracking.git)** | `Python` `OpenCV` `Ultralytics YOLOv8 (PyTorch)` `NumPy, SciPy` | Real-Time Object Detection and Tracking |
-| **[CodeAlpha_LanguageTranslator](https://github.com/Prashant4-hash/CodeAlpha_LanguageTranslator)** | `HTML` | Language translation web tool |
-| **[CodSoft_DevOps_Task_1](https://github.com/Prashant4-hash/CODSOFT_TASKSNO_1)** | `Dockerfile` `Python` | Containerized Flask web app |
-
 ### Core Stack
 
 * **Languages & Data:** Python, SQL, HTML, PowerShell
